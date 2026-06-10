@@ -1,16 +1,31 @@
-## Hi there 👋
+# Subhranil Sengupta
 
-<!--
-**Staticsubh/Staticsubh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Lead Software Engineer (LMTS) — Java | Healthcare APIs | Platform Engineering**
 
-Here are some ideas to get you started:
+11 years of experience building and operating healthcare systems. Currently on the **Clinicals API team at athenahealth**, designing and delivering clinical-data REST APIs. Previously led JVM-stack modernization (Spring 4→5, JBoss EAP 7.1→7.4, JDK 8→11) and security vulnerability remediation across production healthcare fleets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Open Source Contributions
+
+- **apollographql/apollo-mcp-server** — [feat: add issuer (`iss`) validation for OAuth tokens](https://github.com/apollographql/apollo-mcp-server/pull/757) · Merged 2026-06-09. Reworked to per-server issuers after maintainer review to correctly bind validation to each server's signing JWKS.
+- **apollographql/apollo-mcp-server** — [fix: retain tool catalog on transient Uplink manifest fetch failure](https://github.com/apollographql/apollo-mcp-server/pulls) · Open PR.
+- **open-telemetry/opentelemetry.io** — Documentation PR · Open.
+
+---
+
+## Projects
+
+- [agent-orchestration-platform](https://github.com/Staticsubh/agent-orchestration-platform) — Intent-to-Agent orchestration platform; FastAPI backend, Next.js/React Flow frontend, 67 tests, typed and linted, Docker-compose.
+- [DummyMummy](https://github.com/Staticsubh/DummyMummy) — Browser-based voice cloning via ElevenLabs (Vite/React/TypeScript/Tailwind, IndexedDB, wavesurfer.js).
+- [lld-builds](https://github.com/Staticsubh/lld-builds) — Low-level design practice problems in Java (Parking Lot, Vending Machine, Splitwise, LRU/LFU Cache, Rate Limiter, and more). Work in progress.
+
+---
+
+## Focus areas
+
+Java · Spring Boot · REST APIs · Healthcare (FHIR/HL7) · Platform Engineering · Security · System Design · DSA preparation
+
+---
+
+📧 subhranilofficial10@gmail.com · [LinkedIn](https://linkedin.com/in/subhranil-sengupta) · Bangalore, India
